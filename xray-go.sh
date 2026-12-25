@@ -10,7 +10,7 @@ export PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin:/usr/local/sbin:~/bin
 #    - 无 init 环境：setsid + nohup 后台拉起 + pidfile
 # ==============================================================================
 # 你的 GitHub 仓库基地址（上传兼容版脚本后改成自己的；可用环境变量覆盖）
-XRAYGO_REPO_BASE="${XRAYGO_REPO_BASE:-https://raw.githubusercontent.com/41fun/dockercf/main}"
+XRAYGO_REPO_BASE="${XRAYGO_REPO_BASE:-https://raw.githubusercontent.com/crackedmay/docker/main}"
 SERVICE_LOG_DIR="/var/log/xray-go"
 SERVICE_FAILED=0
 
